@@ -3,7 +3,7 @@
 > **Cross-platform multi-FS VFS, Windows FUSE (`ProjFS` / `WinFsp` / `Dokany`) & Linux `FUSE3` — mount archives, disk images, and 28+ filesystems without extracting.**
 > 压缩包与磁盘镜像免解压挂载 · 全平台多文件系统 VFS · Windows FUSE (`ProjFS`/`WinFsp`/`Dokany`) / Linux FUSE3（MIT 核心与可选 GPL/LGPL 插件物理隔离）
 
-[Website (`plyfs.github.io`)](https://plyfs.github.io) · [Core & CLI (`plyfs`)](https://github.com/plyfs/plyfs) · [Pure-MIT Engines (`plyfs-backends`)](https://github.com/plyfs/plyfs-backends) · [Optional GPL Plugins (`plyfs-plugins-gpl`)](https://github.com/plyfs/plyfs-plugins-gpl)
+[Website (`plyfs.github.io`)](https://plyfs.github.io) | [Gaming](https://plyfs.github.io/gaming/) | [Android ROM](https://plyfs.github.io/android/) | [SSHFS (v0.2.1)](https://plyfs.github.io/sshfs/) | [AI Agents](https://plyfs.github.io/agents/) | [Core (`plyfs`)](https://github.com/plyfs/plyfs) | [Engines (`plyfs-backends`)](https://github.com/plyfs/plyfs-backends) | [GPL Plugins (`plyfs-plugins-gpl`)](https://github.com/plyfs/plyfs-plugins-gpl)
 
 ## Quick Install
 
